@@ -16,4 +16,9 @@ public class Account {
         this.salary = salary;
         this.admin = admin;
     }
+
+    // private Variable bekommt eine public getter-Methoden
+    public String getUsername(){
+        return username;
+    }
 }
